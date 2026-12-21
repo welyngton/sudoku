@@ -31,7 +31,9 @@ export abstract class BaseScene extends Phaser.Scene {
   private render(): void {
     this.dirty = false;
     this.tweens.killAll();
-    this.children.removeAll(true);
+    // `children.removeAll()` só tira os objetos da lista: texturas e áreas de toque
+    // continuariam vivas e se acumulariam a cada reconstrução.
+    for (const child of [...this.children.list]) child.destroy();
     const ratio = pixelRatio();
     const cssW = this.scale.width / ratio;
     const cssH = this.scale.height / ratio;
