@@ -1,0 +1,40 @@
+import type { Messages } from './pt';
+
+/** 普通话（简体中文） */
+export const zh: Messages = {
+  langName: '中文',
+  title: '数独',
+  subtitle: '九个数字，唯一解答',
+  play: '开始游戏', continue: '继续', tutorial: '教程', history: '历史',
+  back: '返回', next: '下一步', prev: '上一步', close: '关闭',
+  music: '音乐', sound: '音效', language: '语言',
+  chooseLevel: '选择难度',
+  level1: '入门', level2: '简单', level3: '中等', level4: '困难', level5: '极难',
+  stage: '关卡', randomize: '随机关卡', surprise: '给我惊喜！',
+  undo: '撤销', erase: '擦除', notes: '笔记', hint: '提示',
+  pause: '暂停', resume: '继续', restart: '重新开始', newStage: '新关卡', menu: '菜单',
+  mistakes: '错误', time: '时间', hints: '提示',
+  paused: '游戏已暂停', victory: '恭喜！', victoryBody: '你完成了本关。', best: '最佳时间',
+  loading: '正在生成关卡…', tryAgain: '还不对，再试一次！', wellDone: '做得好！', playNow: '马上开始',
+  tutorialSteps: {
+    welcome: { title: '欢迎！', body: '棋盘共有81格：9行、9列和9个3×3宫。目标是用1到9填满所有格子。' },
+    row: { title: '行', body: '每一行包含1到9且不重复。高亮行缺哪个数字？点击空格并选择数字。' },
+    column: { title: '列', body: '列也遵循同样的规则。请补全高亮的列。' },
+    box: { title: '3×3宫', body: '每个宫同样包含1到9且不重复。请补全高亮的宫。' },
+    naked: { title: '唯一候选数', body: '查看标记格所在的行、列和宫：已经出现的数字都被排除，只剩一个。是哪个？' },
+    hidden: { title: '唯一位置', body: '换个角度看数字：在高亮区域内，{d}只能放在一个格子里。找到它并填入{d}。' },
+    notes: { title: '笔记', body: '拿不准时就做笔记。打开铅笔，在标记格中记下所有可能的候选数。' },
+    pairs: { title: '数对', body: '如果一组中有两格的候选数恰好是相同的两个，这两个数就属于它们，可从该组其他格中划去。这是难题的关键。' },
+    tools: { title: '工具', body: '撤销回退一步，擦除清空格子，笔记切换铅笔，提示揭示一个数字。键盘：1–9、N、Z、H和方向键。' },
+    done: { title: '准备好了！', body: '你已经会玩了。从入门难度开始，按自己的节奏前进吧。' },
+  },
+  historyPages: [
+    { year: '1783', title: '拉丁方阵', body: '瑞士数学家莱昂哈德·欧拉研究了“拉丁方阵”：每个符号在每行每列只出现一次。这是数独的数学基础。' },
+    { year: '1892', title: '法国报纸', body: '19世纪末，《世纪报》《法兰西报》等巴黎报纸刊登了由幻方演变而来的数字谜题，是现代数独的近亲。' },
+    { year: '1979', title: 'Number Place', body: '美国印第安纳州的退休建筑师霍华德·加恩斯设计了带3×3宫的谜题，由Dell杂志以“Number Place”之名发表。' },
+    { year: '1984', title: '日本定名', body: '锻治真起创办的Nikoli出版社把游戏引入日本。“数字必须单身”这句话被缩写为“数独”。' },
+    { year: '2004', title: '风靡全球', body: '新西兰退休法官韦恩·高乐德编写了出题程序，并说服英国《泰晤士报》刊登。几个月内，全世界都在玩。' },
+    { year: '2006', title: '世界锦标赛', body: '首届世界数独锦标赛在意大利卢卡举行，吸引了来自多国的选手。' },
+    { year: '2012', title: '17个提示之谜', body: '完整的数独盘面约有66.7万亿亿个。2012年，研究者用计算机证明：16个提示数无法保证唯一解，最少需要17个。' },
+  ],
+};
