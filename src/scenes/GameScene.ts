@@ -190,7 +190,7 @@ export class GameScene extends BaseScene {
         givens,
         notes: s.data.notes,
         selected: this.selected,
-        wrong: (i) => s.isWrong(i),
+        wrong: (i) => s.isFlagged(i),
         noteMode: this.noteMode,
       },
       (cell, slot) => {

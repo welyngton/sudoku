@@ -13,6 +13,7 @@ Sudoku online, somente frontend, feito com **Phaser** e **TypeScript**.
 - Português, inglês, japonês, mandarim (chinês simplificado), espanhol e francês
 - Música e efeitos sintetizados com Web Audio (sem arquivos de áudio)
 - Layout para celulares, telas quadradas, tablets e computadores
+- Erros apontados só quando o tabuleiro está completo
 - Desfazer, apagar, dica, pausa, recordes e partida salva no navegador
 
 ## Níveis
